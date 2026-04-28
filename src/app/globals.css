@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(circle at 8% 10%, rgba(229, 36, 59, 0.18), transparent 34%),
+    radial-gradient(circle at 90% 0%, rgba(10, 151, 217, 0.22), transparent 38%),
+    radial-gradient(circle at 84% 82%, rgba(253, 157, 36, 0.16), transparent 33%),
+    radial-gradient(circle at 18% 84%, rgba(86, 192, 43, 0.15), transparent 34%),
+    #050b1a;
+}
+
+.sdg-mesh {
+  background-image:
+    linear-gradient(rgba(125, 211, 252, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(125, 211, 252, 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(circle at center, black 45%, transparent 100%);
+}
+
+.glass {
+  background: linear-gradient(150deg, rgba(15, 23, 42, 0.82), rgba(8, 47, 73, 0.5));
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow: 0 18px 50px rgba(2, 8, 23, 0.5);
+  backdrop-filter: blur(8px);
+}
+
+.sdg-border {
+  position: relative;
+  isolation: isolate;
+}
+
+.sdg-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  z-index: -1;
+  background: linear-gradient(
+    120deg,
+    #e5243b,
+    #dda63a,
+    #4c9f38,
+    #26bde2,
+    #0a97d9,
+    #56c02b,
+    #fd9d24,
+    #dd1367,
+    #e5243b
+  );
+  opacity: 0.78;
+}
+
+.sdg-text {
+  background: linear-gradient(90deg, #26bde2, #0a97d9, #56c02b, #fd9d24, #e5243b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.float-soft {
+  animation: floatSoft 8s ease-in-out infinite;
+}
+
+.reveal {
+  animation: reveal 0.8s ease both;
+}
+
+@keyframes floatSoft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

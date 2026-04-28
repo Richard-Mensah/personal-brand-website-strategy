@@ -1,0 +1,30 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SDG wheel inspired logo">
+  <circle cx="256" cy="256" r="244" fill="#111827"/>
+  <g transform="translate(256,256)">
+    <path d="M0 0 L0 -226 A226 226 0 0 1 81.946 -210.63 Z" fill="#E5243B"/>
+    <path d="M0 0 L81.946 -210.63 A226 226 0 0 1 152.965 -166.347 Z" fill="#DDA63A"/>
+    <path d="M0 0 L152.965 -166.347 A226 226 0 0 1 202.761 -99.766 Z" fill="#4C9F38"/>
+    <path d="M0 0 L202.761 -99.766 A226 226 0 0 1 225.513 -13.586 Z" fill="#C5192D"/>
+    <path d="M0 0 L225.513 -13.586 A226 226 0 0 1 213.106 74.756 Z" fill="#FF3A21"/>
+    <path d="M0 0 L213.106 74.756 A226 226 0 0 1 167.782 150.93 Z" fill="#26BDE2"/>
+    <path d="M0 0 L167.782 150.93 A226 226 0 0 1 98.731 203.278 Z" fill="#FCC30B"/>
+    <path d="M0 0 L98.731 203.278 A226 226 0 0 1 13.263 225.611 Z" fill="#A21942"/>
+    <path d="M0 0 L13.263 225.611 A226 226 0 0 1 -74.359 213.247 Z" fill="#FD6925"/>
+    <path d="M0 0 L-74.359 213.247 A226 226 0 0 1 -150.619 168.063 Z" fill="#DD1367"/>
+    <path d="M0 0 L-150.619 168.063 A226 226 0 0 1 -203.138 99.02 Z" fill="#FD9D24"/>
+    <path d="M0 0 L-203.138 99.02 A226 226 0 0 1 -225.644 12.705 Z" fill="#BF8B2E"/>
+    <path d="M0 0 L-225.644 12.705 A226 226 0 0 1 -213.37 -74.001 Z" fill="#3F7E44"/>
+    <path d="M0 0 L-213.37 -74.001 A226 226 0 0 1 -168.059 -150.623 Z" fill="#0A97D9"/>
+    <path d="M0 0 L-168.059 -150.623 A226 226 0 0 1 -99.028 -203.134 Z" fill="#56C02B"/>
+    <path d="M0 0 L-99.028 -203.134 A226 226 0 0 1 -13.427 -225.601 Z" fill="#00689D"/>
+    <path d="M0 0 L-13.427 -225.601 A226 226 0 0 1 0 -226 Z" fill="#19486A"/>
+  </g>
+  <circle cx="256" cy="256" r="134" fill="#050B1A" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  <circle cx="256" cy="256" r="82" fill="url(#g1)"/>
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(90)">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </radialGradient>
+  </defs>
+</svg>
